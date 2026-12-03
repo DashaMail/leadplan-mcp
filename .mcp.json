@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "leadplan": {
+      "type": "http",
+      "url": "https://mcp.leadplan.ru/"
+    }
+  }
+}
