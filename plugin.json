@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "leadplan",
+  "version": "1.0.0",
+  "description": "Website widgets and lead capture: sites, widgets, leads, visitors, statistics and webhooks via the LeadPlan MCP server.",
+  "author": {
+    "name": "LeadPlan",
+    "email": "mcp@leadplan.ru",
+    "url": "https://leadplan.ru"
+  },
+  "homepage": "https://leadplan.ru/api/mcp/",
+  "repository": "https://github.com/DashaMail/leadplan-mcp",
+  "keywords": ["leadplan", "lead-generation", "website-widgets", "marketing", "mcp"]
+}
