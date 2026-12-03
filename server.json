@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.leadplan/mcp",
+  "title": "LeadPlan",
+  "description": "Website widgets and lead capture: sites, widgets, leads, stats. OAuth 2.1, per-section access.",
+  "version": "1.0.0",
+  "websiteUrl": "https://leadplan.ru/api/mcp/",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.leadplan.ru/" }
+  ]
+}
